@@ -1,0 +1,26 @@
+{
+  "study mode": {
+    "speak": "Activating study mode. Stay focused.",
+    "open": {
+      "windows": [
+        "C:\\Users\\YourName\\AppData\\Local\\Programs\\Notion\\Notion.exe"
+      ],
+      "linux": [
+        "/home/madhan/Downloads/Notion.AppImage"
+      ]
+    },
+    "close": {
+      "windows": ["chrome.exe"],
+      "linux": ["firefox"]
+    }
+  },
+
+  "open browser": {
+    "speak": "Opening your browser.",
+    "open": {
+      "windows": ["C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"],
+      "linux": ["/usr/bin/firefox"]
+    },
+    "close": {}
+  }
+}
